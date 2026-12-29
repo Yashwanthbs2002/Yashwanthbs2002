@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yashwanth 👋
 
-<!--
-**Yashwanthbs2002/Yashwanthbs2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Analyst at Flipkart with about 1.5 years of experience in e-commerce operations, reporting and data analysis, and a B.E. in Computer Science (Data Science). I'm now building AI and data applications, and I'm interested in AI, LLM Engineer and Data Scientist roles.
 
-Here are some ideas to get you started:
+## Featured project: [MetricMind AI](https://github.com/Yashwanthbs2002/MetricMind-AI)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When a business number suddenly changes, did the business change, or is the data broken? MetricMind AI finds unusual days, checks the data and explains the evidence.
+
+A personal project on public data, built with the help of an AI assistant.
+
+**Built with:** Python, PostgreSQL, scikit-learn, LangChain, Gemini, ChromaDB, FastAPI, Streamlit, Docker
+
+## Currently learning
+
+Evaluating LLM answers, and improving anomaly detection
